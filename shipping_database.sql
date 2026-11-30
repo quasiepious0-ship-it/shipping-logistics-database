@@ -19,3 +19,8 @@ INSERT INTO Shipments VALUES
 (5, 'Ghana Foods Ltd', 'Tema', 'Accra', 'Food', 900, 'Pending');
 
 SELECT * FROM Shipments;
+-- Find shipments going to Tema
+
+SELECT *
+FROM Shipments
+WHERE Destination = 'Tema';
